@@ -101,7 +101,7 @@
  
 ## 💼 Experience
 - **Full Stack Developer**, LPU Online — *May 2026 – Present*
-- **Software Engineer**, OTPless Solutions Private Limited — *Dec 2024 – Apr 2026*
+- **Software Engineer**, OTPless — *Dec 2024 – Apr 2026*
 - **Full Stack Developer Intern**, Agami Technologies — *Mar 2024 – May 2024*
 ---
  
